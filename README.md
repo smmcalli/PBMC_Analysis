@@ -33,4 +33,4 @@ __Demonstrated Experience:__
 
 __Key Findings:__
 - The top 10 most variable genes across cells were (1)PPBP (2)LYZ (3)S100A9 (4)IGLL5 (5)GNLY (6)FTL (7)PF4 (8)FTH1 (9)S100A8 (10)FCER1A
-- This sample contains T cells, B cells, NK cells, and monocytes
+- This sample contains T cells, B cells, NK cells, Monocytes, Dendritic Cells, and Platelets 
