@@ -1,4 +1,4 @@
-# RNA_Pipeline
+# PBMC Analysis
 
 __Dataset:__
 
